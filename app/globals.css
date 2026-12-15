@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@theme inline {
+  --font-bebas: var(--font-bebas);
+  --font-barlow: var(--font-barlow);
+  --font-ibm-mono: var(--font-ibm-mono);
+}
+
+
+:root {
+  --color-bg: #0a0e14;
+  --color-bg-light: #101620;
+  --color-surface: #161d29;
+  --color-border: #2a3340;
+  --color-border-light: #7fb7ff;
+  --color-text: #cfd8e3;
+  --color-text-muted: #8fa6c4;
+  --color-accent: #7fb7ff;
+  --color-accent-dim: #41597d;
+  --color-white: #f0f4fa;
+  --color-black: #070a0f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: black;
+  /* background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb)); */
+}
